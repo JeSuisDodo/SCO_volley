@@ -15,7 +15,7 @@ DTSTART:20261113T190000Z
 DTEND:20261113T210000Z
 SUMMARY:SCO 5 - Baugé 1 (victoire 3-1)
 DESCRIPTION:Coupe de l'Anjou mixte\, 1er tour de coupe\nSets : 25:19\, 19:
- 25\, 25:22\, 25:14\nhttps://jesuisdodo.github.io/SCO_volley/#sco5
+ 25\, 25:22\, 25:14
 END:VEVENT
 BEGIN:VEVENT
 UID:PTPL49-CDM-mixA019@sco-volley
@@ -23,8 +23,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270205T190000Z
 DTEND:20270205T210000Z
 SUMMARY:ASLM 7 - SCO 5
-DESCRIPTION:Coupe de l'Anjou mixte\, 2ème tour de coupe\nExtérieur\nhttp
- s://jesuisdodo.github.io/SCO_volley/#sco5
+DESCRIPTION:Coupe de l'Anjou mixte\, 2ème tour de coupe\nExtérieur
 LOCATION:Salle Jean Lehay
 END:VEVENT
 END:VCALENDAR

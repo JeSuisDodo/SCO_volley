@@ -21,7 +21,6 @@ from zoneinfo import ZoneInfo
 # --- Réglages ---------------------------------------------------------------
 SAISON = "2026/2027"
 SORTIE = Path(__file__).with_name("matchs.json")
-SITE = "https://jesuisdodo.github.io/SCO_volley/"
 AGENDAS = Path(__file__).with_name("calendriers")
 DUREE = datetime.timedelta(hours=2)  # durée d'un match dans l'agenda
 BASE = "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php"
@@ -407,7 +406,6 @@ def agenda(eq, competitions, maj):
             details.append("Domicile" if m["ed"] == eq[0] else "Extérieur")
             if not m["heure"]:
                 details.append("Heure à confirmer")
-        details.append(f"{SITE}#{eq[0]}")
         jour = datetime.date.fromisoformat(m["date"])
         if m["heure"]:
             debut = datetime.datetime.combine(jour, datetime.time.fromisoformat(m["heure"]), ZoneInfo("Europe/Paris"))

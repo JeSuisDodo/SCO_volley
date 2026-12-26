@@ -15,7 +15,7 @@ DTSTART:20261003T160000Z
 DTEND:20261003T180000Z
 SUMMARY:SCO R2M - Les Neptunes de Nantes (défaite 2-3)
 DESCRIPTION:Régionale 2 masculine\nSets : 21:25\, 19:25\, 25:20\, 25:17\,
-  11:15\nhttps://jesuisdodo.github.io/SCO_volley/#r2m
+  11:15
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-1@sco-volley
@@ -23,8 +23,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261011T140000Z
 DTEND:20261011T160000Z
 SUMMARY:La Baule Volley-Ball - SCO R2M (victoire 3-1)
-DESCRIPTION:Régionale 2 masculine\nSets : 25:27\, 25:18\, 25:27\, 22:25\n
- https://jesuisdodo.github.io/SCO_volley/#r2m
+DESCRIPTION:Régionale 2 masculine\nSets : 25:27\, 25:18\, 25:27\, 22:25
 END:VEVENT
 BEGIN:VEVENT
 UID:PTPL49-COM-COMA006@sco-volley
@@ -33,7 +32,7 @@ DTSTART:20261023T180000Z
 DTEND:20261023T200000Z
 SUMMARY:VCA DS - SCO R2M (victoire 3-0)
 DESCRIPTION:Coupe de l'Anjou masculine\, 1er tour de coupe\nSets : 15:25\,
-  19:25\, 9:25\nhttps://jesuisdodo.github.io/SCO_volley/#r2m
+  19:25\, 9:25
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-2@sco-volley
@@ -42,7 +41,7 @@ DTSTART:20261031T170000Z
 DTEND:20261031T190000Z
 SUMMARY:SCO R2M - Saint-Barthélemy-d'Anjou VB (victoire 3-2)
 DESCRIPTION:Régionale 2 masculine\nSets : 19:25\, 29:27\, 22:25\, 25:13\,
-  15:9\nhttps://jesuisdodo.github.io/SCO_volley/#r2m
+  15:9
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-3@sco-volley
@@ -50,8 +49,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261107T200000Z
 DTEND:20261107T220000Z
 SUMMARY:CSSG Le Mans - SCO R2M (victoire 3-1)
-DESCRIPTION:Régionale 2 masculine\nSets : 23:25\, 25:17\, 17:25\, 16:25\n
- https://jesuisdodo.github.io/SCO_volley/#r2m
+DESCRIPTION:Régionale 2 masculine\nSets : 23:25\, 25:17\, 17:25\, 16:25
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-4@sco-volley
@@ -59,8 +57,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261121T170000Z
 DTEND:20261121T190000Z
 SUMMARY:SCO R2M - Aizenay Volley-Ball (victoire 3-1)
-DESCRIPTION:Régionale 2 masculine\nSets : 19:25\, 25:17\, 25:17\, 25:22\n
- https://jesuisdodo.github.io/SCO_volley/#r2m
+DESCRIPTION:Régionale 2 masculine\nSets : 19:25\, 25:17\, 25:17\, 25:22
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-5@sco-volley
@@ -68,8 +65,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261128T190000Z
 DTEND:20261128T210000Z
 SUMMARY:Volley Club Clisson - SCO R2M (défaite 1-3)
-DESCRIPTION:Régionale 2 masculine\nSets : 25:16\, 25:21\, 14:25\, 25:11\n
- https://jesuisdodo.github.io/SCO_volley/#r2m
+DESCRIPTION:Régionale 2 masculine\nSets : 25:16\, 25:21\, 14:25\, 25:11
 END:VEVENT
 BEGIN:VEVENT
 UID:PTPL49-COM-COMA013@sco-volley
@@ -78,7 +74,7 @@ DTSTART:20261204T183000Z
 DTEND:20261204T203000Z
 SUMMARY:SCO R2M - SCO PNM (défaite 1-3)
 DESCRIPTION:Coupe de l'Anjou masculine\, 2ème tour de coupe\nSets : 25:23
- \, 20:25\, 23:25\, 20:25\nhttps://jesuisdodo.github.io/SCO_volley/#r2m
+ \, 20:25\, 23:25\, 20:25
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-6@sco-volley
@@ -87,7 +83,7 @@ DTSTART:20261205T170000Z
 DTEND:20261205T190000Z
 SUMMARY:SCO R2M - Jeunesse Sport Coulaines (victoire 3-2)
 DESCRIPTION:Régionale 2 masculine\nSets : 21:25\, 25:18\, 18:25\, 29:27\,
-  15:13\nhttps://jesuisdodo.github.io/SCO_volley/#r2m
+  15:13
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-7@sco-volley
@@ -95,8 +91,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
 SUMMARY:SCO R2M - Volley Club Fontenaisien (défaite 1-3)
-DESCRIPTION:Régionale 2 masculine\nSets : 15:25\, 24:26\, 25:19\, 19:25\n
- https://jesuisdodo.github.io/SCO_volley/#r2m
+DESCRIPTION:Régionale 2 masculine\nSets : 15:25\, 24:26\, 25:19\, 19:25
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-8@sco-volley
@@ -104,8 +99,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270109T170000Z
 DTEND:20270109T190000Z
 SUMMARY:SCO R2M - Éveil Sportif Florentin
-DESCRIPTION:Régionale 2 masculine\nDomicile\nhttps://jesuisdodo.github.io
- /SCO_volley/#r2m
+DESCRIPTION:Régionale 2 masculine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-9@sco-volley
@@ -113,8 +107,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270116T170000Z
 DTEND:20270116T190000Z
 SUMMARY:Les Neptunes de Nantes - SCO R2M
-DESCRIPTION:Régionale 2 masculine\nExtérieur\nhttps://jesuisdodo.github.
- io/SCO_volley/#r2m
+DESCRIPTION:Régionale 2 masculine\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-10@sco-volley
@@ -122,8 +115,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270130T170000Z
 DTEND:20270130T190000Z
 SUMMARY:SCO R2M - La Baule Volley-Ball
-DESCRIPTION:Régionale 2 masculine\nDomicile\nhttps://jesuisdodo.github.io
- /SCO_volley/#r2m
+DESCRIPTION:Régionale 2 masculine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-11@sco-volley
@@ -131,8 +123,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270213T173000Z
 DTEND:20270213T193000Z
 SUMMARY:Saint-Barthélemy-d'Anjou VB - SCO R2M
-DESCRIPTION:Régionale 2 masculine\nExtérieur\nhttps://jesuisdodo.github.
- io/SCO_volley/#r2m
+DESCRIPTION:Régionale 2 masculine\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-12@sco-volley
@@ -140,8 +131,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270220T170000Z
 DTEND:20270220T190000Z
 SUMMARY:SCO R2M - CSSG Le Mans
-DESCRIPTION:Régionale 2 masculine\nDomicile\nhttps://jesuisdodo.github.io
- /SCO_volley/#r2m
+DESCRIPTION:Régionale 2 masculine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-13@sco-volley
@@ -149,8 +139,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270313T200000Z
 DTEND:20270313T220000Z
 SUMMARY:Aizenay Volley-Ball - SCO R2M
-DESCRIPTION:Régionale 2 masculine\nExtérieur\nhttps://jesuisdodo.github.
- io/SCO_volley/#r2m
+DESCRIPTION:Régionale 2 masculine\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-14@sco-volley
@@ -158,8 +147,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270327T170000Z
 DTEND:20270327T190000Z
 SUMMARY:SCO R2M - Volley Club Clisson
-DESCRIPTION:Régionale 2 masculine\nDomicile\nhttps://jesuisdodo.github.io
- /SCO_volley/#r2m
+DESCRIPTION:Régionale 2 masculine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-15@sco-volley
@@ -167,8 +155,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270403T160000Z
 DTEND:20270403T180000Z
 SUMMARY:Jeunesse Sport Coulaines - SCO R2M
-DESCRIPTION:Régionale 2 masculine\nExtérieur\nhttps://jesuisdodo.github.
- io/SCO_volley/#r2m
+DESCRIPTION:Régionale 2 masculine\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-16@sco-volley
@@ -176,8 +163,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270417T190000Z
 DTEND:20270417T210000Z
 SUMMARY:Volley Club Fontenaisien - SCO R2M
-DESCRIPTION:Régionale 2 masculine\nExtérieur\nhttps://jesuisdodo.github.
- io/SCO_volley/#r2m
+DESCRIPTION:Régionale 2 masculine\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-R2M-1243798-17@sco-volley
@@ -185,7 +171,6 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270425T120000Z
 DTEND:20270425T140000Z
 SUMMARY:Éveil Sportif Florentin - SCO R2M
-DESCRIPTION:Régionale 2 masculine\nExtérieur\nhttps://jesuisdodo.github.
- io/SCO_volley/#r2m
+DESCRIPTION:Régionale 2 masculine\nExtérieur
 END:VEVENT
 END:VCALENDAR

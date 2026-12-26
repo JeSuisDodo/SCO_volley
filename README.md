@@ -10,21 +10,21 @@ Une seule page : prochains matchs, résultats, coupes et classements de toutes l
 - `maj_matchs.py` : relit les pages de la FFvolley et réécrit `matchs.json` et les agendas.
 - `.github/workflows/maj-matchs.yml` : lance ce script chaque matin vers 7 h.
 
-## Mettre la page en ligne
+## Voir la page
 
-Dans le dépôt : Settings > Pages > Deploy from a branch, branche `main`, dossier `/ (root)`.
-L'adresse sera https://jesuisdodo.github.io/SCO_volley/
+La page n'a pas besoin d'être en ligne : sur GitHub, Code > Download ZIP, décompresser, puis ouvrir `index.html`.
+Elle lit `matchs.json` directement dans ce dépôt : inutile de la télécharger de nouveau pour avoir les nouveaux résultats.
 
-Chaque équipe a son lien direct, par exemple `#n2f`, `#n3m` ou `#sco1`.
-
-Pour voir la page sur son ordinateur : `python3 -m http.server`, puis http://localhost:8000.
+Chaque équipe a son lien direct, par exemple `index.html#n2f`.
 
 ## Agendas
 
-Choisir une équipe sur la page, puis « Ajouter à Google Agenda ». Les agendas sont réécrits chaque matin avec les matchs ;
-Google les relit ensuite de lui-même, avec un délai qui peut atteindre 12 heures.
-Les liens ne marchent qu'une fois GitHub Pages activé. Si l'adresse du site change, modifier `SITE` dans `maj_matchs.py`
-et dans `index.html` : les personnes déjà abonnées devront s'abonner de nouveau.
+Choisir une équipe sur la page, puis « Ajouter à Google Agenda ». L'agenda est lu dans le dépôt, par exemple :
+https://raw.githubusercontent.com/JeSuisDodo/SCO_volley/main/calendriers/n2f.ics
+
+L'action GitHub réécrit les agendas chaque matin avec les matchs. Google les relit ensuite de lui-même.
+
+**Le dépôt doit rester public** et garder son nom, sinon la page et les agendas ne trouvent plus leurs données.
 
 ## Origine des données
 

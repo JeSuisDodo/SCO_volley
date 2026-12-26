@@ -15,7 +15,7 @@ DTSTART:20260926T120000Z
 DTEND:20260926T140000Z
 SUMMARY:SCO M15M 1 - ASB Rezé Volley 44 2 (victoire 3-0)
 DESCRIPTION:M15 masculins\, régional poule Argent\nSets : 25:6\, 25:9\, 2
- 5:8\nhttps://jesuisdodo.github.io/SCO_volley/#m15m1
+ 5:8
 END:VEVENT
 BEGIN:VEVENT
 UID:cdf-m15m-1266634-1@sco-volley
@@ -24,8 +24,7 @@ DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 TRANSP:TRANSPARENT
 SUMMARY:SCO M15M 1 - Jeanne d'Arc de Rennes (défaite 0-2)
-DESCRIPTION:Coupe de France M15 masculins\nSets : 13:25\, 17:25\nhttps://j
- esuisdodo.github.io/SCO_volley/#m15m1
+DESCRIPTION:Coupe de France M15 masculins\nSets : 13:25\, 17:25
 END:VEVENT
 BEGIN:VEVENT
 UID:cdf-m15m-1266634-0@sco-volley
@@ -33,8 +32,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261004T083000Z
 DTEND:20261004T103000Z
 SUMMARY:ASPTT Laval - SCO M15M 1 (défaite 0-2)
-DESCRIPTION:Coupe de France M15 masculins\nSets : 25:12\, 25:15\nhttps://j
- esuisdodo.github.io/SCO_volley/#m15m1
+DESCRIPTION:Coupe de France M15 masculins\nSets : 25:12\, 25:15
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-MMR-1269120-1@sco-volley
@@ -43,7 +41,7 @@ DTSTART:20261017T123000Z
 DTEND:20261017T143000Z
 SUMMARY:Challans Volley-Ball - SCO M15M 1 (victoire 3-0)
 DESCRIPTION:M15 masculins\, régional poule Argent\nSets : 22:25\, 28:30\,
-  20:25\nhttps://jesuisdodo.github.io/SCO_volley/#m15m1
+  20:25
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-MMR-1269120-2@sco-volley
@@ -52,7 +50,7 @@ DTSTART:20261114T150000Z
 DTEND:20261114T170000Z
 SUMMARY:Entente Choletaise Volley-Ball - SCO M15M 1 (défaite 1-3)
 DESCRIPTION:M15 masculins\, régional poule Argent\nSets : 25:15\, 23:25\,
-  25:22\, 25:18\nhttps://jesuisdodo.github.io/SCO_volley/#m15m1
+  25:22\, 25:18
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-MMR-1269120-3@sco-volley
@@ -61,7 +59,7 @@ DTSTART:20261121T130000Z
 DTEND:20261121T150000Z
 SUMMARY:SCO M15M 1 - Volley Club Fontenaisien (victoire 3-0)
 DESCRIPTION:M15 masculins\, régional poule Argent\nSets : 25:18\, 25:18\,
-  25:12\nhttps://jesuisdodo.github.io/SCO_volley/#m15m1
+  25:12
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-MMR-1269120-4@sco-volley
@@ -70,7 +68,7 @@ DTSTART:20261128T130000Z
 DTEND:20261128T150000Z
 SUMMARY:SCO M15M 1 - Montaigu Vendée Boufféré VB (victoire 3-2)
 DESCRIPTION:M15 masculins\, régional poule Argent\nSets : 21:25\, 20:25\,
-  25:11\, 25:17\, 15:11\nhttps://jesuisdodo.github.io/SCO_volley/#m15m1
+  25:11\, 25:17\, 15:11
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-MMR-1269120-5@sco-volley
@@ -79,6 +77,6 @@ DTSTART:20261212T130000Z
 DTEND:20261212T150000Z
 SUMMARY:US Bouguenais Volley-Ball - SCO M15M 1 (défaite 2-3)
 DESCRIPTION:M15 masculins\, régional poule Argent\nSets : 25:15\, 20:25\,
-  16:25\, 25:10\, 15:9\nhttps://jesuisdodo.github.io/SCO_volley/#m15m1
+  16:25\, 25:10\, 15:9
 END:VEVENT
 END:VCALENDAR

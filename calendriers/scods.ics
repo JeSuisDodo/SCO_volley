@@ -15,7 +15,7 @@ DTSTART:20261110T183000Z
 DTEND:20261110T203000Z
 SUMMARY:SCO DS - SMVB DEP (défaite 1-3)
 DESCRIPTION:Coupe de l'Anjou masculine\, 1er tour de coupe\nSets : 25:13\,
-  20:25\, 17:25\, 23:25\nhttps://jesuisdodo.github.io/SCO_volley/#scods
+  20:25\, 17:25\, 23:25
 END:VEVENT
 BEGIN:VEVENT
 UID:PTPL49-COM-COM022@sco-volley
@@ -24,6 +24,6 @@ DTSTART:20261201T200000Z
 DTEND:20261201T220000Z
 SUMMARY:ENOA DSM - SCO DS (défaite 0-3)
 DESCRIPTION:Coupe de l'Anjou masculine\, 1er tour de challenge\nSets : 25:
- 12\, 25:16\, 25:17\nhttps://jesuisdodo.github.io/SCO_volley/#scods
+ 12\, 25:16\, 25:17
 END:VEVENT
 END:VCALENDAR

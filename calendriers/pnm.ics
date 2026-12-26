@@ -14,8 +14,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20260920T113000Z
 DTEND:20260920T133000Z
 SUMMARY:ASB Rezé Volley 2 - SCO PNM (défaite 0-3)
-DESCRIPTION:Pré-nationale masculine\nSets : 25:12\, 25:14\, 25:10\nhttps:
- //jesuisdodo.github.io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nSets : 25:12\, 25:14\, 25:10
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-1@sco-volley
@@ -24,7 +23,6 @@ DTSTART:20261003T180000Z
 DTEND:20261003T200000Z
 SUMMARY:SCO PNM - Montaigu Vendée Boufféré VB (victoire 3-1)
 DESCRIPTION:Pré-nationale masculine\nSets : 25:15\, 25:23\, 24:26\, 25:18
- \nhttps://jesuisdodo.github.io/SCO_volley/#pnm
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-2@sco-volley
@@ -33,7 +31,6 @@ DTSTART:20261010T163000Z
 DTEND:20261010T183000Z
 SUMMARY:La Roche-sur-Yon Volley-Ball - SCO PNM (défaite 1-3)
 DESCRIPTION:Pré-nationale masculine\nSets : 25:15\, 20:25\, 25:21\, 25:23
- \nhttps://jesuisdodo.github.io/SCO_volley/#pnm
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-3@sco-volley
@@ -41,8 +38,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261024T180000Z
 DTEND:20261024T200000Z
 SUMMARY:ASCED Riaillé - SCO PNM (victoire 3-0)
-DESCRIPTION:Pré-nationale masculine\nSets : 23:25\, 15:25\, 16:25\nhttps:
- //jesuisdodo.github.io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nSets : 23:25\, 15:25\, 16:25
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-4@sco-volley
@@ -50,8 +46,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261031T200000Z
 DTEND:20261031T220000Z
 SUMMARY:CSSG Le Mans - SCO PNM (victoire 3-0)
-DESCRIPTION:Pré-nationale masculine\nSets : 21:25\, 20:25\, 18:25\nhttps:
- //jesuisdodo.github.io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nSets : 21:25\, 20:25\, 18:25
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-5@sco-volley
@@ -59,8 +54,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261107T190000Z
 DTEND:20261107T210000Z
 SUMMARY:SCO PNM - ASPTT Laval 3 (victoire 3-0)
-DESCRIPTION:Pré-nationale masculine\nSets : 25:14\, 25:22\, 25:22\nhttps:
- //jesuisdodo.github.io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nSets : 25:14\, 25:22\, 25:22
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-6@sco-volley
@@ -69,7 +63,7 @@ DTSTART:20261121T200000Z
 DTEND:20261121T220000Z
 SUMMARY:Les Neptunes de Nantes - SCO PNM (victoire 3-2)
 DESCRIPTION:Pré-nationale masculine\nSets : 16:25\, 28:26\, 25:23\, 27:29
- \, 9:15\nhttps://jesuisdodo.github.io/SCO_volley/#pnm
+ \, 9:15
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-7@sco-volley
@@ -78,7 +72,6 @@ DTSTART:20261128T190000Z
 DTEND:20261128T210000Z
 SUMMARY:SCO PNM - Saint-Herblain Volley-Ball (victoire 3-1)
 DESCRIPTION:Pré-nationale masculine\nSets : 27:29\, 25:20\, 25:21\, 25:22
- \nhttps://jesuisdodo.github.io/SCO_volley/#pnm
 END:VEVENT
 BEGIN:VEVENT
 UID:PTPL49-COM-COMA013@sco-volley
@@ -87,7 +80,7 @@ DTSTART:20261204T183000Z
 DTEND:20261204T203000Z
 SUMMARY:SCO R2M - SCO PNM (victoire 3-1)
 DESCRIPTION:Coupe de l'Anjou masculine\, 2ème tour de coupe\nSets : 25:23
- \, 20:25\, 23:25\, 20:25\nhttps://jesuisdodo.github.io/SCO_volley/#pnm
+ \, 20:25\, 23:25\, 20:25
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-8@sco-volley
@@ -95,8 +88,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261220T120000Z
 DTEND:20261220T140000Z
 SUMMARY:Saint-Nazaire VB Atlantique - SCO PNM (victoire 3-0)
-DESCRIPTION:Pré-nationale masculine\nSets : 19:25\, 22:25\, 18:25\nhttps:
- //jesuisdodo.github.io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nSets : 19:25\, 22:25\, 18:25
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-9@sco-volley
@@ -104,8 +96,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270109T170000Z
 DTEND:20270109T190000Z
 SUMMARY:SCO PNM - Sables Étudiants Club
-DESCRIPTION:Pré-nationale masculine\nDomicile\nhttps://jesuisdodo.github.
- io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-10@sco-volley
@@ -113,8 +104,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270116T190000Z
 DTEND:20270116T210000Z
 SUMMARY:SCO PNM - ASB Rezé Volley 2
-DESCRIPTION:Pré-nationale masculine\nDomicile\nhttps://jesuisdodo.github.
- io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-11@sco-volley
@@ -122,8 +112,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270130T200000Z
 DTEND:20270130T220000Z
 SUMMARY:Montaigu Vendée Boufféré VB - SCO PNM
-DESCRIPTION:Pré-nationale masculine\nExtérieur\nhttps://jesuisdodo.githu
- b.io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-12@sco-volley
@@ -131,8 +120,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270213T190000Z
 DTEND:20270213T210000Z
 SUMMARY:SCO PNM - La Roche-sur-Yon Volley-Ball
-DESCRIPTION:Pré-nationale masculine\nDomicile\nhttps://jesuisdodo.github.
- io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-13@sco-volley
@@ -140,8 +128,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270220T190000Z
 DTEND:20270220T210000Z
 SUMMARY:SCO PNM - ASCED Riaillé
-DESCRIPTION:Pré-nationale masculine\nDomicile\nhttps://jesuisdodo.github.
- io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-14@sco-volley
@@ -149,8 +136,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270227T170000Z
 DTEND:20270227T190000Z
 SUMMARY:SCO PNM - CSSG Le Mans
-DESCRIPTION:Pré-nationale masculine\nDomicile\nhttps://jesuisdodo.github.
- io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-15@sco-volley
@@ -158,8 +144,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270306T170000Z
 DTEND:20270306T190000Z
 SUMMARY:ASPTT Laval 3 - SCO PNM
-DESCRIPTION:Pré-nationale masculine\nExtérieur\nhttps://jesuisdodo.githu
- b.io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-16@sco-volley
@@ -167,8 +152,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270320T190000Z
 DTEND:20270320T210000Z
 SUMMARY:SCO PNM - Les Neptunes de Nantes
-DESCRIPTION:Pré-nationale masculine\nDomicile\nhttps://jesuisdodo.github.
- io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-17@sco-volley
@@ -176,8 +160,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270327T173000Z
 DTEND:20270327T193000Z
 SUMMARY:Saint-Herblain Volley-Ball - SCO PNM
-DESCRIPTION:Pré-nationale masculine\nExtérieur\nhttps://jesuisdodo.githu
- b.io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-18@sco-volley
@@ -185,8 +168,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270417T180000Z
 DTEND:20270417T200000Z
 SUMMARY:SCO PNM - Saint-Nazaire VB Atlantique
-DESCRIPTION:Pré-nationale masculine\nDomicile\nhttps://jesuisdodo.github.
- io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNM-1243795-19@sco-volley
@@ -194,7 +176,6 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270424T163000Z
 DTEND:20270424T183000Z
 SUMMARY:Sables Étudiants Club - SCO PNM
-DESCRIPTION:Pré-nationale masculine\nExtérieur\nhttps://jesuisdodo.githu
- b.io/SCO_volley/#pnm
+DESCRIPTION:Pré-nationale masculine\nExtérieur
 END:VEVENT
 END:VCALENDAR

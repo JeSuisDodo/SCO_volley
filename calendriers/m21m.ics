@@ -15,8 +15,7 @@ DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 TRANSP:TRANSPARENT
 SUMMARY:Alerte Sportive Montlouis - SCO M21M (victoire 2-0)
-DESCRIPTION:Coupe de France M21 masculins\nSets : 14:25\, 19:25\nhttps://j
- esuisdodo.github.io/SCO_volley/#m21m
+DESCRIPTION:Coupe de France M21 masculins\nSets : 14:25\, 19:25
 END:VEVENT
 BEGIN:VEVENT
 UID:cdf-m21m-1280659-1@sco-volley
@@ -25,8 +24,7 @@ DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 TRANSP:TRANSPARENT
 SUMMARY:Tours Volley-Ball - SCO M21M (défaite 0-2)
-DESCRIPTION:Coupe de France M21 masculins\nSets : 25:13\, 25:11\nhttps://j
- esuisdodo.github.io/SCO_volley/#m21m
+DESCRIPTION:Coupe de France M21 masculins\nSets : 25:13\, 25:11
 END:VEVENT
 BEGIN:VEVENT
 UID:cdf-m21m-1291775-1@sco-volley
@@ -35,8 +33,7 @@ DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 TRANSP:TRANSPARENT
 SUMMARY:SCO M21M - Patronage Laïque Lorient (victoire 2-0)
-DESCRIPTION:Coupe de France M21 masculins\nSets : 27:25\, 25:13\nhttps://j
- esuisdodo.github.io/SCO_volley/#m21m
+DESCRIPTION:Coupe de France M21 masculins\nSets : 27:25\, 25:13
 END:VEVENT
 BEGIN:VEVENT
 UID:cdf-m21m-1291775-0@sco-volley
@@ -44,8 +41,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261115T090000Z
 DTEND:20261115T110000Z
 SUMMARY:VB Guichen - SCO M21M (victoire 2-0)
-DESCRIPTION:Coupe de France M21 masculins\nSets : 19:25\, 23:25\nhttps://j
- esuisdodo.github.io/SCO_volley/#m21m
+DESCRIPTION:Coupe de France M21 masculins\nSets : 19:25\, 23:25
 END:VEVENT
 BEGIN:VEVENT
 UID:cdf-m21m-1319144-1@sco-volley
@@ -54,8 +50,7 @@ DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
 SUMMARY:SCO M21M - Stade Poitevin Volley (défaite 0-2)
-DESCRIPTION:Coupe de France M21 masculins\nSets : 15:25\, 15:25\nhttps://j
- esuisdodo.github.io/SCO_volley/#m21m
+DESCRIPTION:Coupe de France M21 masculins\nSets : 15:25\, 15:25
 END:VEVENT
 BEGIN:VEVENT
 UID:cdf-m21m-1319144-0@sco-volley
@@ -63,7 +58,6 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261213T100000Z
 DTEND:20261213T120000Z
 SUMMARY:SCO M21M - Les Neptunes de Nantes (défaite 0-2)
-DESCRIPTION:Coupe de France M21 masculins\nSets : 25:27\, 21:25\nhttps://j
- esuisdodo.github.io/SCO_volley/#m21m
+DESCRIPTION:Coupe de France M21 masculins\nSets : 25:27\, 21:25
 END:VEVENT
 END:VCALENDAR

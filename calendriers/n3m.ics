@@ -15,7 +15,7 @@ DTSTART:20260927T140000Z
 DTEND:20260927T160000Z
 SUMMARY:SCO N3M - SA Mérignacais 2 (victoire 3-1)
 DESCRIPTION:Nationale 3 masculine\, poule D\nSets : 22:25\, 25:10\, 25:23\
- , 26:24\nhttps://jesuisdodo.github.io/SCO_volley/#n3m
+ , 26:24
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-1@sco-volley
@@ -24,7 +24,7 @@ DTSTART:20261004T140000Z
 DTEND:20261004T160000Z
 SUMMARY:SCO N3M - La Rochelle Volley Ball (victoire 3-2)
 DESCRIPTION:Nationale 3 masculine\, poule D\nSets : 25:23\, 22:25\, 25:20\
- , 22:25\, 15:10\nhttps://jesuisdodo.github.io/SCO_volley/#n3m
+ , 22:25\, 15:10
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-2@sco-volley
@@ -32,8 +32,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261011T140000Z
 DTEND:20261011T160000Z
 SUMMARY:SCO N3M - Stade Poitevin Volley (victoire 3-0)
-DESCRIPTION:Nationale 3 masculine\, poule D\nSets : 25:22\, 31:29\, 25:22\
- nhttps://jesuisdodo.github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nSets : 25:22\, 31:29\, 25:22
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-3@sco-volley
@@ -42,7 +41,7 @@ DTSTART:20261024T183000Z
 DTEND:20261024T203000Z
 SUMMARY:Saint-Barthélemy-d'Anjou VB - SCO N3M (défaite 2-3)
 DESCRIPTION:Nationale 3 masculine\, poule D\nSets : 21:25\, 16:25\, 25:20\
- , 28:26\, 15:13\nhttps://jesuisdodo.github.io/SCO_volley/#n3m
+ , 28:26\, 15:13
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-4@sco-volley
@@ -50,8 +49,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261101T150000Z
 DTEND:20261101T170000Z
 SUMMARY:SCO N3M - Vannes Volley 56 (victoire 3-0)
-DESCRIPTION:Nationale 3 masculine\, poule D\nSets : 25:19\, 25:17\, 25:11\
- nhttps://jesuisdodo.github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nSets : 25:19\, 25:17\, 25:11
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-5@sco-volley
@@ -60,7 +58,7 @@ DTSTART:20261107T190000Z
 DTEND:20261107T210000Z
 SUMMARY:CA Brive Corrèze Volley - SCO N3M (victoire 3-2)
 DESCRIPTION:Nationale 3 masculine\, poule D\nSets : 25:19\, 20:25\, 25:19\
- , 21:25\, 13:15\nhttps://jesuisdodo.github.io/SCO_volley/#n3m
+ , 21:25\, 13:15
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-6@sco-volley
@@ -69,7 +67,7 @@ DTSTART:20261122T150000Z
 DTEND:20261122T170000Z
 SUMMARY:SCO N3M - US Bouguenais Volley-Ball (défaite 2-3)
 DESCRIPTION:Nationale 3 masculine\, poule D\nSets : 25:23\, 24:26\, 19:25\
- , 25:18\, 8:15\nhttps://jesuisdodo.github.io/SCO_volley/#n3m
+ , 25:18\, 8:15
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-7@sco-volley
@@ -77,8 +75,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261129T150000Z
 DTEND:20261129T170000Z
 SUMMARY:SCO N3M - CM Floirac Volley (victoire 3-0)
-DESCRIPTION:Nationale 3 masculine\, poule D\nSets : 25:14\, 25:18\, 27:25\
- nhttps://jesuisdodo.github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nSets : 25:14\, 25:18\, 27:25
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-8@sco-volley
@@ -86,8 +83,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261206T150000Z
 DTEND:20261206T170000Z
 SUMMARY:Saint Avertin Sports - SCO N3M (défaite 0-3)
-DESCRIPTION:Nationale 3 masculine\, poule D\nSets : 25:16\, 25:23\, 25:17\
- nhttps://jesuisdodo.github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nSets : 25:16\, 25:23\, 25:17
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-9@sco-volley
@@ -96,7 +92,7 @@ DTSTART:20261220T150000Z
 DTEND:20261220T170000Z
 SUMMARY:SCO N3M - Tours Volley-Ball 3 (victoire 3-1)
 DESCRIPTION:Nationale 3 masculine\, poule D\nSets : 25:19\, 25:19\, 23:25\
- , 26:24\nhttps://jesuisdodo.github.io/SCO_volley/#n3m
+ , 26:24
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-10@sco-volley
@@ -104,8 +100,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270110T140000Z
 DTEND:20270110T160000Z
 SUMMARY:Entente Choletaise Volley-Ball - SCO N3M
-DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur\nhttps://jesuisdod
- o.github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-11@sco-volley
@@ -113,8 +108,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270117T120000Z
 DTEND:20270117T140000Z
 SUMMARY:SA Mérignacais 2 - SCO N3M
-DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur\nhttps://jesuisdod
- o.github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-12@sco-volley
@@ -122,8 +116,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270130T193000Z
 DTEND:20270130T213000Z
 SUMMARY:La Rochelle Volley Ball - SCO N3M
-DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur\nhttps://jesuisdod
- o.github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-13@sco-volley
@@ -131,8 +124,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270214T140000Z
 DTEND:20270214T160000Z
 SUMMARY:Stade Poitevin Volley - SCO N3M
-DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur\nhttps://jesuisdod
- o.github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-14@sco-volley
@@ -140,8 +132,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270221T150000Z
 DTEND:20270221T170000Z
 SUMMARY:SCO N3M - Saint-Barthélemy-d'Anjou VB
-DESCRIPTION:Nationale 3 masculine\, poule D\nDomicile\nhttps://jesuisdodo.
- github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-15@sco-volley
@@ -149,8 +140,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270228T130000Z
 DTEND:20270228T150000Z
 SUMMARY:Vannes Volley 56 - SCO N3M
-DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur\nhttps://jesuisdod
- o.github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-16@sco-volley
@@ -158,8 +148,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270307T150000Z
 DTEND:20270307T170000Z
 SUMMARY:SCO N3M - CA Brive Corrèze Volley
-DESCRIPTION:Nationale 3 masculine\, poule D\nDomicile\nhttps://jesuisdodo.
- github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-17@sco-volley
@@ -167,8 +156,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270321T150000Z
 DTEND:20270321T170000Z
 SUMMARY:US Bouguenais Volley-Ball - SCO N3M
-DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur\nhttps://jesuisdod
- o.github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-18@sco-volley
@@ -176,8 +164,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270328T130000Z
 DTEND:20270328T150000Z
 SUMMARY:CM Floirac Volley - SCO N3M
-DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur\nhttps://jesuisdod
- o.github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-19@sco-volley
@@ -185,8 +172,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270404T140000Z
 DTEND:20270404T160000Z
 SUMMARY:SCO N3M - Saint Avertin Sports
-DESCRIPTION:Nationale 3 masculine\, poule D\nDomicile\nhttps://jesuisdodo.
- github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-20@sco-volley
@@ -194,8 +180,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270418T110000Z
 DTEND:20270418T130000Z
 SUMMARY:Tours Volley-Ball 3 - SCO N3M
-DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur\nhttps://jesuisdod
- o.github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:ABCCS-3MD-1243716-21@sco-volley
@@ -203,7 +188,6 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270425T140000Z
 DTEND:20270425T160000Z
 SUMMARY:SCO N3M - Entente Choletaise Volley-Ball
-DESCRIPTION:Nationale 3 masculine\, poule D\nDomicile\nhttps://jesuisdodo.
- github.io/SCO_volley/#n3m
+DESCRIPTION:Nationale 3 masculine\, poule D\nDomicile
 END:VEVENT
 END:VCALENDAR

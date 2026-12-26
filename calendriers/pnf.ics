@@ -15,7 +15,7 @@ DTSTART:20261003T163000Z
 DTEND:20261003T183000Z
 SUMMARY:Montaigu Vendée Boufféré VB - SCO PNF (défaite 2-3)
 DESCRIPTION:Pré-nationale féminine\nSets : 17:25\, 25:22\, 25:18\, 14:25
- \, 21:19\nhttps://jesuisdodo.github.io/SCO_volley/#pnf
+ \, 21:19
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-1@sco-volley
@@ -24,7 +24,6 @@ DTSTART:20261010T160000Z
 DTEND:20261010T180000Z
 SUMMARY:SCO PNF - US Bouguenais Volley-Ball (victoire 3-1)
 DESCRIPTION:Pré-nationale féminine\nSets : 25:10\, 25:21\, 21:25\, 25:11
- \nhttps://jesuisdodo.github.io/SCO_volley/#pnf
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-2@sco-volley
@@ -33,7 +32,6 @@ DTSTART:20261024T163000Z
 DTEND:20261024T183000Z
 SUMMARY:Saint-Barthélemy-d'Anjou VB - SCO PNF (victoire 3-1)
 DESCRIPTION:Pré-nationale féminine\nSets : 25:15\, 23:25\, 12:25\, 16:25
- \nhttps://jesuisdodo.github.io/SCO_volley/#pnf
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-3@sco-volley
@@ -41,8 +39,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261107T170000Z
 DTEND:20261107T190000Z
 SUMMARY:SCO PNF - Saint-Nazaire VB Atlantique (victoire 3-0)
-DESCRIPTION:Pré-nationale féminine\nSets : 25:19\, 25:20\, 25:20\nhttps:
- //jesuisdodo.github.io/SCO_volley/#pnf
+DESCRIPTION:Pré-nationale féminine\nSets : 25:19\, 25:20\, 25:20
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-4@sco-volley
@@ -51,7 +48,6 @@ DTSTART:20261122T150000Z
 DTEND:20261122T170000Z
 SUMMARY:Les Neptunes de Nantes - SCO PNF (victoire 3-1)
 DESCRIPTION:Pré-nationale féminine\nSets : 25:23\, 25:27\, 15:25\, 21:25
- \nhttps://jesuisdodo.github.io/SCO_volley/#pnf
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-5@sco-volley
@@ -60,7 +56,6 @@ DTSTART:20261128T170000Z
 DTEND:20261128T190000Z
 SUMMARY:SCO PNF - Saint-Herblain Volley-Ball (victoire 3-1)
 DESCRIPTION:Pré-nationale féminine\nSets : 25:14\, 25:11\, 18:25\, 25:11
- \nhttps://jesuisdodo.github.io/SCO_volley/#pnf
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-6@sco-volley
@@ -68,8 +63,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261205T193000Z
 DTEND:20261205T213000Z
 SUMMARY:ASPTT Laval 2 - SCO PNF (victoire 3-0)
-DESCRIPTION:Pré-nationale féminine\nSets : 17:25\, 21:25\, 20:25\nhttps:
- //jesuisdodo.github.io/SCO_volley/#pnf
+DESCRIPTION:Pré-nationale féminine\nSets : 17:25\, 21:25\, 20:25
 END:VEVENT
 BEGIN:VEVENT
 UID:PTPL49-COF-COFA011@sco-volley
@@ -78,7 +72,7 @@ DTSTART:20261215T180000Z
 DTEND:20261215T200000Z
 SUMMARY:St Barth DEP 1 - SCO PNF (victoire 3-1)
 DESCRIPTION:Coupe de l'Anjou féminine\, 2ème tour de coupe\nSets : 22:25
- \, 27:25\, 18:25\, 16:25\nhttps://jesuisdodo.github.io/SCO_volley/#pnf
+ \, 27:25\, 18:25\, 16:25
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-7@sco-volley
@@ -87,7 +81,6 @@ DTSTART:20261219T173000Z
 DTEND:20261219T193000Z
 SUMMARY:CSSG Le Mans - SCO PNF (victoire 3-1)
 DESCRIPTION:Pré-nationale féminine\nSets : 24:26\, 17:25\, 25:23\, 22:25
- \nhttps://jesuisdodo.github.io/SCO_volley/#pnf
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-8@sco-volley
@@ -95,8 +88,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270109T190000Z
 DTEND:20270109T210000Z
 SUMMARY:SCO PNF - Épesses Herbiers Volley-Ball
-DESCRIPTION:Pré-nationale féminine\nDomicile\nhttps://jesuisdodo.github.
- io/SCO_volley/#pnf
+DESCRIPTION:Pré-nationale féminine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-9@sco-volley
@@ -104,8 +96,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270116T170000Z
 DTEND:20270116T190000Z
 SUMMARY:SCO PNF - Montaigu Vendée Boufféré VB
-DESCRIPTION:Pré-nationale féminine\nDomicile\nhttps://jesuisdodo.github.
- io/SCO_volley/#pnf
+DESCRIPTION:Pré-nationale féminine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-10@sco-volley
@@ -113,8 +104,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270131T123000Z
 DTEND:20270131T143000Z
 SUMMARY:US Bouguenais Volley-Ball - SCO PNF
-DESCRIPTION:Pré-nationale féminine\nExtérieur\nhttps://jesuisdodo.githu
- b.io/SCO_volley/#pnf
+DESCRIPTION:Pré-nationale féminine\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-11@sco-volley
@@ -122,8 +112,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270213T170000Z
 DTEND:20270213T190000Z
 SUMMARY:SCO PNF - Saint-Barthélemy-d'Anjou VB
-DESCRIPTION:Pré-nationale féminine\nDomicile\nhttps://jesuisdodo.github.
- io/SCO_volley/#pnf
+DESCRIPTION:Pré-nationale féminine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-12@sco-volley
@@ -131,8 +120,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270221T120000Z
 DTEND:20270221T140000Z
 SUMMARY:Saint-Nazaire VB Atlantique - SCO PNF
-DESCRIPTION:Pré-nationale féminine\nExtérieur\nhttps://jesuisdodo.githu
- b.io/SCO_volley/#pnf
+DESCRIPTION:Pré-nationale féminine\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-13@sco-volley
@@ -140,8 +128,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270320T170000Z
 DTEND:20270320T190000Z
 SUMMARY:SCO PNF - Les Neptunes de Nantes
-DESCRIPTION:Pré-nationale féminine\nDomicile\nhttps://jesuisdodo.github.
- io/SCO_volley/#pnf
+DESCRIPTION:Pré-nationale féminine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-14@sco-volley
@@ -149,8 +136,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270327T200000Z
 DTEND:20270327T220000Z
 SUMMARY:Saint-Herblain Volley-Ball - SCO PNF
-DESCRIPTION:Pré-nationale féminine\nExtérieur\nhttps://jesuisdodo.githu
- b.io/SCO_volley/#pnf
+DESCRIPTION:Pré-nationale féminine\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-15@sco-volley
@@ -158,8 +144,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270403T160000Z
 DTEND:20270403T180000Z
 SUMMARY:SCO PNF - ASPTT Laval 2
-DESCRIPTION:Pré-nationale féminine\nDomicile\nhttps://jesuisdodo.github.
- io/SCO_volley/#pnf
+DESCRIPTION:Pré-nationale féminine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-16@sco-volley
@@ -167,8 +152,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270417T160000Z
 DTEND:20270417T180000Z
 SUMMARY:SCO PNF - CSSG Le Mans
-DESCRIPTION:Pré-nationale féminine\nDomicile\nhttps://jesuisdodo.github.
- io/SCO_volley/#pnf
+DESCRIPTION:Pré-nationale féminine\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:LIPL-PNF-1243793-17@sco-volley
@@ -176,7 +160,6 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270424T190000Z
 DTEND:20270424T210000Z
 SUMMARY:Épesses Herbiers Volley-Ball - SCO PNF
-DESCRIPTION:Pré-nationale féminine\nExtérieur\nhttps://jesuisdodo.githu
- b.io/SCO_volley/#pnf
+DESCRIPTION:Pré-nationale féminine\nExtérieur
 END:VEVENT
 END:VCALENDAR

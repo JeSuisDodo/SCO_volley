@@ -14,8 +14,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261010T120000Z
 DTEND:20261010T140000Z
 SUMMARY:SCO M15F 2 - AC Longué Volley Ball (victoire 3-0)
-DESCRIPTION:M15 féminines 4x4\, phase 1\nSets : 25:18\, 25:14\, 25:12\nht
- tps://jesuisdodo.github.io/SCO_volley/#m15f2
+DESCRIPTION:M15 féminines 4x4\, phase 1\nSets : 25:18\, 25:14\, 25:12
 END:VEVENT
 BEGIN:VEVENT
 UID:PTPL49-5F2-1266874-1@sco-volley
@@ -24,7 +23,7 @@ DTSTART:20261107T100000Z
 DTEND:20261107T120000Z
 SUMMARY:Volley Club de l'Authion - SCO M15F 2 (défaite 2-3)
 DESCRIPTION:M15 féminines 4x4\, phase 1\nSets : 14:25\, 25:19\, 25:5\, 20
- :25\, 20:18\nhttps://jesuisdodo.github.io/SCO_volley/#m15f2
+ :25\, 20:18
 END:VEVENT
 BEGIN:VEVENT
 UID:PTPL49-5F2-1266874-2@sco-volley
@@ -33,7 +32,7 @@ DTSTART:20261114T130000Z
 DTEND:20261114T150000Z
 SUMMARY:SCO M15F 2 - Saint-Barthélemy 2 (victoire 3-1)
 DESCRIPTION:M15 féminines 4x4\, phase 1\nSets : 20:25\, 25:22\, 25:13\, 2
- 5:15\nhttps://jesuisdodo.github.io/SCO_volley/#m15f2
+ 5:15
 END:VEVENT
 BEGIN:VEVENT
 UID:PTPL49-5F2-1266874-3@sco-volley
@@ -41,8 +40,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261128T130000Z
 DTEND:20261128T150000Z
 SUMMARY:Saint-Barthélemy 1 - SCO M15F 2 (victoire 3-0)
-DESCRIPTION:M15 féminines 4x4\, phase 1\nSets : 17:25\, 22:25\, 20:25\nht
- tps://jesuisdodo.github.io/SCO_volley/#m15f2
+DESCRIPTION:M15 féminines 4x4\, phase 1\nSets : 17:25\, 22:25\, 20:25
 END:VEVENT
 BEGIN:VEVENT
 UID:PTPL49-5F2-1266874-4@sco-volley
@@ -50,8 +48,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20261212T130000Z
 DTEND:20261212T150000Z
 SUMMARY:SCO M15F 2 - Entente Nord Ouest Anjou VB (victoire 3-0)
-DESCRIPTION:M15 féminines 4x4\, phase 1\nSets : 25:18\, 25:9\, 25:17\nhtt
- ps://jesuisdodo.github.io/SCO_volley/#m15f2
+DESCRIPTION:M15 féminines 4x4\, phase 1\nSets : 25:18\, 25:9\, 25:17
 END:VEVENT
 BEGIN:VEVENT
 UID:PTPL49-5FE-1323875-0@sco-volley
@@ -59,8 +56,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270109T100000Z
 DTEND:20270109T120000Z
 SUMMARY:Volley Club de l'Authion - SCO M15F 2
-DESCRIPTION:M15 féminines 4x4\, poule haute\nExtérieur\nhttps://jesuisdo
- do.github.io/SCO_volley/#m15f2
+DESCRIPTION:M15 féminines 4x4\, poule haute\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:PTPL49-5FE-1323875-1@sco-volley
@@ -68,8 +64,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270116T130000Z
 DTEND:20270116T150000Z
 SUMMARY:SCO M15F 2 - ECVB 1
-DESCRIPTION:M15 féminines 4x4\, poule haute\nDomicile\nhttps://jesuisdodo
- .github.io/SCO_volley/#m15f2
+DESCRIPTION:M15 féminines 4x4\, poule haute\nDomicile
 END:VEVENT
 BEGIN:VEVENT
 UID:PTPL49-5FE-1323875-2@sco-volley
@@ -77,8 +72,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270123T130000Z
 DTEND:20270123T150000Z
 SUMMARY:ECVB 2 - SCO M15F 2
-DESCRIPTION:M15 féminines 4x4\, poule haute\nExtérieur\nhttps://jesuisdo
- do.github.io/SCO_volley/#m15f2
+DESCRIPTION:M15 féminines 4x4\, poule haute\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:PTPL49-5FE-1323875-3@sco-volley
@@ -86,8 +80,7 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270213T130000Z
 DTEND:20270213T150000Z
 SUMMARY:Saint-Macaire 1 - SCO M15F 2
-DESCRIPTION:M15 féminines 4x4\, poule haute\nExtérieur\nhttps://jesuisdo
- do.github.io/SCO_volley/#m15f2
+DESCRIPTION:M15 féminines 4x4\, poule haute\nExtérieur
 END:VEVENT
 BEGIN:VEVENT
 UID:PTPL49-5FE-1323875-4@sco-volley
@@ -95,7 +88,6 @@ DTSTAMP:20261226T153000Z
 DTSTART:20270320T130000Z
 DTEND:20270320T150000Z
 SUMMARY:SCO M15F 2 - Saint-Barthélemy-d'Anjou VB
-DESCRIPTION:M15 féminines 4x4\, poule haute\nDomicile\nhttps://jesuisdodo
- .github.io/SCO_volley/#m15f2
+DESCRIPTION:M15 féminines 4x4\, poule haute\nDomicile
 END:VEVENT
 END:VCALENDAR

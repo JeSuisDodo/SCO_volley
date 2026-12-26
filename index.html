@@ -150,7 +150,8 @@ footer .wrap{display:grid;gap:4px}
 
 <script>
 {
-const SITE = 'https://jesuisdodo.github.io/SCO_volley/';
+/* Le dépôt public GitHub sert les données : la page n'a pas besoin d'être en ligne. */
+const DEPOT = 'https://raw.githubusercontent.com/JeSuisDodo/SCO_volley/main/';
 const PAS = 10;
 const JOURS = ['dim.','lun.','mar.','mer.','jeu.','ven.','sam.'];
 const MOIS = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
@@ -205,7 +206,7 @@ function listes() {
 function agenda() {
   $('agenda').hidden = !equipe;
   if (!equipe) return;
-  const lien = SITE + 'calendriers/' + equipe + '.ics';
+  const lien = DEPOT + 'calendriers/' + equipe + '.ics';
   $('t0').textContent = 'Calendrier SCO ' + EQ[equipe].court;
   $('google').href = 'https://calendar.google.com/calendar/r?cid=' + encodeURIComponent(lien.replace('https:', 'webcal:'));
   $('lien-ics').value = lien;
@@ -260,7 +261,9 @@ $('copier').addEventListener('click', async () => {
 });
 addEventListener('hashchange', () => DATA && depuisAdresse());
 
-fetch('matchs.json?j=' + aujourdhui(), {cache: 'no-cache'}).then(r => { if (!r.ok) throw r.status; return r.json(); }).then(d => {
+const lire = u => fetch(u, {cache: 'no-cache'}).then(r => { if (!r.ok) throw r.status; return r.json(); });
+/* D'abord la version du jour dans le dépôt, sinon la copie placée à côté de la page. */
+lire(DEPOT + 'matchs.json').catch(() => lire('matchs.json')).then(d => {
   DATA = d;
   d.equipes.forEach(e => EQ[e.id] = e);
   d.poules.forEach(p => p.matchs.forEach(m => TOUS.push({...m, comp: p.nom})));
@@ -269,7 +272,7 @@ fetch('matchs.json?j=' + aujourdhui(), {cache: 'no-cache'}).then(r => { if (!r.o
   $('maj').textContent = 'Dernière mise à jour le ' + new Date(d.maj).toLocaleDateString('fr-FR', {day: 'numeric', month: 'long', year: 'numeric'}) + '.';
   $('listes').hidden = false;
   depuisAdresse();
-}).catch(() => { $('maj').textContent = 'Les matchs n\'ont pas pu être chargés. Rechargez la page dans quelques instants.'; });
+}).catch(() => { $('maj').textContent = 'Les matchs n\'ont pas pu être chargés. Vérifiez votre connexion, puis rechargez la page.'; });
 }
 </script>
 </body>
