@@ -35,6 +35,7 @@ Le premier relevé vient donc de copies de ses données :
 - le site de l'ASLM, relevé FFvolley du 23 décembre 2026 : équipes loisir et Coupes de l'Anjou.
 
 Tant que la FFvolley ne répond pas, le script garde ces données. Ensuite il lit directement son site.
+Chaque poule relue sur la FFvolley porte alors `"source": "FFvolley"` dans `matchs.json`.
 
 ## À entretenir
 

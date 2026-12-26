@@ -321,7 +321,7 @@ def lire(comite, code, nom, equipes, coupe):
             if coupe:
                 m["tour"] = tour
             matchs.append(m)
-    p = {"id": f"{comite}-{code}", "code": code, "nom": nom, "url": url, "matchs": matchs}
+    p = {"id": f"{comite}-{code}", "code": code, "nom": nom, "url": url, "source": "FFvolley", "matchs": matchs}
     if not coupe:
         p["classement"] = lire_classement(lignes, equipes)
     return p
@@ -340,8 +340,9 @@ def mettre_a_jour(liste, anciennes, coupe):
             p = lire(comite, code, nom, equipes, coupe)
             if not p["matchs"]:
                 raise ValueError("aucun match du club trouvé")
-            if ancienne and joues(p) < joues(ancienne):
-                raise ValueError("moins de résultats que la veille")
+            # Un petit écart est normal (match annulé, forfait retiré) ; un gros écart, non.
+            if ancienne and joues(ancienne) - joues(p) > max(2, joues(ancienne) // 4):
+                raise ValueError("beaucoup moins de résultats que la veille")
             if ancienne and not coupe and not p["classement"]:
                 p["classement"] = ancienne["classement"]
             print(f"{comite} {code} : {len(p['matchs'])} matchs du club")
