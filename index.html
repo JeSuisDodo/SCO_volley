@@ -53,6 +53,12 @@ header svg{position:absolute;right:calc(var(--gut) - 12px);top:50%;height:128%;t
 #groupes{padding-bottom:4px}
 #equipes button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--inv)}
 
+.agenda{display:flex;flex-wrap:wrap;gap:10px;align-items:center;border:2px solid var(--ink);border-radius:8px;padding:16px}
+.agenda h2,.agenda p{flex:1 1 100%}
+.agenda p{color:var(--muted);font-size:.95rem;max-width:70ch}
+.agenda .plus{display:inline-flex;align-items:center;text-decoration:none}
+.agenda .plein{background:var(--ink);color:var(--inv)}
+.agenda input{flex:1 1 100%;min-height:44px;font:inherit;font-size:1rem;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:0 12px}
 main{padding-block:20px 64px;display:grid;gap:44px}
 .maj{margin-bottom:-22px}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:36px 24px;align-items:start}
@@ -122,6 +128,13 @@ footer .wrap{display:grid;gap:4px}
 
 <main class="wrap">
   <p class="maj" id="maj" role="status">Chargement des matchs…</p>
+  <section class="agenda" id="agenda" aria-labelledby="t0" hidden>
+    <h2 id="t0"></h2>
+    <a class="plus plein" id="google" target="_blank" rel="noopener">Ajouter à Google Agenda</a>
+    <button class="plus" type="button" id="copier">Copier le lien</button>
+    <input id="lien-ics" type="text" readonly aria-label="Lien de l'agenda">
+    <p>Si un match change, votre agenda change aussi, avec un délai qui peut atteindre une journée. À ajouter depuis un ordinateur : les matchs apparaissent ensuite sur le téléphone. Pour iPhone ou Outlook, copiez le lien et abonnez-vous à ce calendrier.</p>
+  </section>
   <div class="cols" id="listes" hidden>
     <section aria-labelledby="t1"><h2 id="t1">Prochains matchs</h2><ul id="next"></ul><button class="plus" type="button" id="plus-next">Voir plus de matchs</button></section>
     <section aria-labelledby="t2"><h2 id="t2">Derniers résultats</h2><ul id="last"></ul><button class="plus" type="button" id="plus-last">Voir plus de résultats</button></section>
@@ -137,6 +150,7 @@ footer .wrap{display:grid;gap:4px}
 
 <script>
 {
+const SITE = 'https://jesuisdodo.github.io/SCO_volley/';
 const PAS = 10;
 const JOURS = ['dim.','lun.','mar.','mer.','jeu.','ven.','sam.'];
 const MOIS = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
@@ -188,8 +202,18 @@ function listes() {
   $('plus-last').hidden = last.length <= nLast;
 }
 
+function agenda() {
+  $('agenda').hidden = !equipe;
+  if (!equipe) return;
+  const lien = SITE + 'calendriers/' + equipe + '.ics';
+  $('t0').textContent = 'Calendrier SCO ' + EQ[equipe].court;
+  $('google').href = 'https://calendar.google.com/calendar/r?cid=' + encodeURIComponent(lien.replace('https:', 'webcal:'));
+  $('lien-ics').value = lien;
+  $('copier').textContent = 'Copier le lien';
+}
+
 function rendu() {
-  boutons(); listes();
+  boutons(); agenda(); listes();
   const coupes = DATA.coupes.map(c => ({c, ms: c.matchs.filter(garde).sort((a, b) => quand(a).localeCompare(quand(b)))})).filter(x => x.ms.length);
   $('s-coupes').hidden = !coupes.length;
   $('coupes').innerHTML = coupes.map(({c, ms}) => '<div class="cup"><div><b>' + esc(c.nom) + '</b>' +
@@ -229,6 +253,11 @@ $('groupes').addEventListener('click', ev => { const b = ev.target.closest('butt
 $('equipes').addEventListener('click', ev => { const b = ev.target.closest('button'); if (b) { choisir(groupe, b.dataset.e); document.querySelector('#equipes [aria-pressed=true]').focus({preventScroll: true}); } });
 $('plus-next').addEventListener('click', () => { nNext += PAS; listes(); });
 $('plus-last').addEventListener('click', () => { nLast += PAS; listes(); });
+$('lien-ics').addEventListener('focus', ev => ev.target.select());
+$('copier').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText($('lien-ics').value); $('copier').textContent = 'Lien copié'; }
+  catch (_) { $('lien-ics').focus(); $('copier').textContent = 'Lien sélectionné, à copier'; }
+});
 addEventListener('hashchange', () => DATA && depuisAdresse());
 
 fetch('matchs.json?j=' + aujourdhui(), {cache: 'no-cache'}).then(r => { if (!r.ok) throw r.status; return r.json(); }).then(d => {

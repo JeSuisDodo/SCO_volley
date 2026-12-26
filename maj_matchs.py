@@ -3,7 +3,7 @@
 Mise à jour des matchs du SCO Volley (Angers).
 
 Lit les calendriers et classements publiés par la FFvolley et réécrit matchs.json,
-lu par index.html. Lancé une fois par jour par .github/workflows/maj-matchs.yml.
+lu par index.html, et un agenda par équipe (calendriers/*.ics) pour Google Agenda. Lancé une fois par jour par .github/workflows/maj-matchs.yml.
 
 Aucune dépendance : Python 3.9 ou plus suffit.
 Utilisation :  python3 maj_matchs.py
@@ -16,10 +16,14 @@ import time
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 # --- Réglages ---------------------------------------------------------------
 SAISON = "2026/2027"
 SORTIE = Path(__file__).with_name("matchs.json")
+SITE = "https://jesuisdodo.github.io/SCO_volley/"
+AGENDAS = Path(__file__).with_name("calendriers")
+DUREE = datetime.timedelta(hours=2)  # durée d'un match dans l'agenda
 BASE = "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php"
 
 NAT, LIGUE, DEP = "ABCCS", "LIPL", "PTPL49"  # national, Pays de la Loire, Maine-et-Loire
@@ -367,6 +371,61 @@ def main():
     return 0
 
 
+def ics_texte(t):
+    return t.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+
+
+def ics_plier(ligne):
+    """Coupe les lignes à 75 octets, comme le demande le format iCalendar."""
+    sortie, taille = "", 0
+    for c in ligne:
+        n = len(c.encode("utf-8"))
+        if taille + n > 74:
+            sortie, taille = sortie + "\r\n ", 1
+        sortie, taille = sortie + c, taille + n
+    return sortie
+
+
+def agenda(eq, competitions, maj):
+    """Agenda iCalendar de tous les matchs d'une équipe."""
+    noms = {e[0]: f"SCO {e[1]}" for e in EQUIPES}
+    horodatage = datetime.datetime.fromisoformat(maj).astimezone(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    lignes = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//SCO Volley//Matchs//FR", "CALSCALE:GREGORIAN",
+              "METHOD:PUBLISH", f"X-WR-CALNAME:{ics_texte(noms[eq[0]])} (volley)", "X-WR-TIMEZONE:Europe/Paris",
+              f"X-WR-CALDESC:{ics_texte('Matchs de l’équipe ' + eq[2])}",
+              "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"]
+    matchs = [(c, m) for c in competitions for m in c["matchs"] if eq[0] in (m["ed"], m["ee"])]
+    for c, m in sorted(matchs, key=lambda x: (x[1]["date"], x[1]["heure"], x[1]["code"])):
+        titre = f"{noms.get(m['ed'], m['dom'])} - {noms.get(m['ee'], m['ext'])}"
+        details = [c["nom"] + (f", {m['tour'].lower()}" if m.get("tour") else "")]
+        if m["sd"] is not None:
+            nous, eux = (m["sd"], m["se"]) if m["ed"] == eq[0] else (m["se"], m["sd"])
+            titre += f" ({'victoire' if nous > eux else 'défaite'} {nous}-{eux})"
+            if m["sets"]:
+                details.append(m["sets"] if m["sets"] == "Forfait" else "Sets : " + m["sets"])
+        else:
+            details.append("Domicile" if m["ed"] == eq[0] else "Extérieur")
+            if not m["heure"]:
+                details.append("Heure à confirmer")
+        details.append(f"{SITE}#{eq[0]}")
+        jour = datetime.date.fromisoformat(m["date"])
+        if m["heure"]:
+            debut = datetime.datetime.combine(jour, datetime.time.fromisoformat(m["heure"]), ZoneInfo("Europe/Paris"))
+            utc = [d.astimezone(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ") for d in (debut, debut + DUREE)]
+            dates = [f"DTSTART:{utc[0]}", f"DTEND:{utc[1]}"]
+        else:  # heure inconnue : événement sur la journée
+            dates = [f"DTSTART;VALUE=DATE:{jour:%Y%m%d}", f"DTEND;VALUE=DATE:{jour + datetime.timedelta(days=1):%Y%m%d}",
+                     "TRANSP:TRANSPARENT"]
+        # L'identifiant suit le code du match : un match reporté est déplacé, pas dupliqué.
+        lignes += ["BEGIN:VEVENT", f"UID:{c['id']}-{m['code']}@sco-volley", f"DTSTAMP:{horodatage}", *dates,
+                   f"SUMMARY:{ics_texte(titre)}", f"DESCRIPTION:{ics_texte(chr(10).join(details))}"]
+        if m["salle"]:
+            lignes.append(f"LOCATION:{ics_texte(m['salle'].title())}")
+        lignes.append("END:VEVENT")
+    lignes.append("END:VCALENDAR")
+    return "".join(ics_plier(x) + "\r\n" for x in lignes)
+
+
 def ecrire(poules, coupes, maj):
     donnees = {
         "maj": maj, "saison": SAISON,
@@ -374,7 +433,10 @@ def ecrire(poules, coupes, maj):
         "poules": poules, "coupes": coupes,
     }
     SORTIE.write_text(json.dumps(donnees, ensure_ascii=False, indent=1) + "\n", "utf-8")
-    print(f"Écrit : {SORTIE}")
+    AGENDAS.mkdir(exist_ok=True)
+    for e in EQUIPES:
+        (AGENDAS / f"{e[0]}.ics").write_bytes(agenda(e, poules + coupes, maj).encode("utf-8"))
+    print(f"Écrit : {SORTIE} et {len(EQUIPES)} agendas")
 
 
 if __name__ == "__main__":
