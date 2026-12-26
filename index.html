@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>SCO Volley, matchs et résultats</title>
+<meta name="claude:search" content="Page des matchs d'un club de volley : prochains matchs, derniers résultats, coupes et classements, à filtrer par catégorie et par équipe. Présentation en noir et blanc, version claire et sombre.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Tous les matchs du SCO Volley à Angers : prochains matchs, résultats, coupes et classements de chaque équipe.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23fff' stroke-width='2.5'/%3E%3Cpath d='M16 16V7M16 16l8 4.5M16 16l-8 4.5' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Teko;font-display:swap;font-weight:500;src:url(fonts/teko-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Teko;font-display:swap;font-weight:600;src:url(fonts/teko-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Teko;font-display:swap;font-weight:700;src:url(fonts/teko-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-display:swap;font-weight:400;src:url(fonts/source-sans-3-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-display:swap;font-weight:600;src:url(fonts/source-sans-3-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-display:swap;font-weight:700;src:url(fonts/source-sans-3-latin-700-normal.woff2) format("woff2")}
+
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#fff,#0b0b0b); --surface:light-dark(#fff,#151515); --soft:light-dark(#f0f0f0,#242424);
+  --ink:light-dark(#000,#fff); --inv:light-dark(#fff,#000); --muted:light-dark(#595959,#a8a8a8); --line:light-dark(#d4d4d4,#3a3a3a);
+  --display:Teko,"Arial Narrow",system-ui,sans-serif;
+  --gut:max(16px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.06rem/1.5 "Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.wrap{max-width:68rem;margin:0 auto;padding-inline:var(--gut)}
+h1,h2{font-family:var(--display);font-weight:600;line-height:.9;margin:0}
+h2{font-size:1.9rem;line-height:1}
+p{margin:0}
+a{color:inherit;text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+header{background:#000;color:#fff;padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid var(--line);overflow:hidden}
+header .wrap{position:relative;padding-block:clamp(28px,6vw,60px) clamp(22px,5vw,44px)}
+header h1{font-size:clamp(4rem,14vw,8.5rem);font-weight:700;line-height:.78;text-transform:uppercase;position:relative}
+header p{position:relative;font-size:clamp(1.1rem,2.5vw,1.35rem);margin-top:10px}
+header svg{position:absolute;right:calc(var(--gut) - 12px);top:50%;height:128%;transform:translateY(-50%);fill:none;stroke:#fff;stroke-width:2;opacity:.32}
+
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*var(--gut));padding:8px var(--gut)}
+.row::-webkit-scrollbar{display:none}
+.row button{flex:none;white-space:nowrap;min-height:44px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:0 16px;font-weight:600}
+.row button:hover{border-color:var(--ink)}
+#groupes button{border:0;border-radius:0;background:none;padding:0 4px;margin-right:14px;border-bottom:4px solid transparent;font:600 1.45rem/1 var(--display)}
+#groupes button[aria-pressed=true]{border-color:var(--ink)}
+#groupes{padding-bottom:4px}
+#equipes button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--inv)}
+
+main{padding-block:20px 64px;display:grid;gap:44px}
+.maj{margin-bottom:-22px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:36px 24px;align-items:start}
+section{display:grid;gap:12px;align-content:start}
+.maj,.empty{color:var(--muted)}
+.empty{border:1px dashed var(--line);border-radius:8px;padding:14px 16px}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.match{display:grid;grid-template-columns:3.8rem minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.date{display:grid;justify-items:center;line-height:1;border-right:1px solid var(--line);padding-right:12px;font-size:.88rem;color:var(--muted)}
+.date b{font:600 2.1rem/1 var(--display);color:var(--ink)}
+.comp{font-size:.86rem;color:var(--muted);line-height:1.3}
+.vs{line-height:1.3;overflow-wrap:break-word}
+.vs b{font-weight:700;white-space:nowrap}
+.vs i{font-style:normal;color:var(--muted)}
+.info{font-size:.88rem;color:var(--muted);line-height:1.35;margin-top:2px}
+.res{display:grid;justify-items:end;gap:4px;font-size:.86rem;color:var(--muted)}
+.pill{font:600 1.4rem/1 var(--display);padding:6px 10px 3px;border-radius:5px;border:2px solid var(--ink);color:var(--ink);white-space:nowrap}
+.win{background:var(--ink);color:var(--inv)}
+.neutre{background:var(--soft);border-color:var(--soft)}
+.plus{justify-self:start;min-height:44px;border:2px solid var(--ink);background:none;border-radius:8px;padding:0 18px;font-weight:700}
+.plus:hover{background:var(--ink);color:var(--inv)}
+.cup{display:grid;gap:8px;align-content:start}
+.cup>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 14px}
+
+details{border:1px solid var(--line);border-radius:8px;background:var(--surface);overflow:hidden}
+summary{display:flex;flex-wrap:wrap;gap:2px 14px;justify-content:space-between;align-items:center;min-height:52px;padding:10px 14px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary b::before{content:"+";display:inline-block;width:1.1em;font-weight:700}
+details[open] summary b::before{content:"−"}
+summary span{color:var(--muted);font-size:.95rem}
+details[open] summary{background:#000;color:#fff}
+details[open] summary span{color:#d0d0d0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:right;white-space:nowrap;padding:8px 9px;border-bottom:1px solid var(--line)}
+th{font-weight:600;font-size:.88rem;color:var(--muted)}
+th:nth-child(2),td:nth-child(2){text-align:left;white-space:normal;width:100%}
+.us td{background:var(--soft);font-weight:700}
+.us td:first-child{box-shadow:inset 5px 0 0 var(--ink)}
+.lien{display:block;padding:10px 14px;font-size:.95rem}
+
+footer{background:#000;color:#d6d6d6;padding-block:26px calc(26px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);font-size:.95rem}
+footer .wrap{display:grid;gap:4px}
+@media (max-width:600px){
+  .match{grid-template-columns:3.2rem minmax(0,1fr);gap:6px 12px;padding:12px}
+  .date{grid-row:1/3;align-self:stretch;align-content:center;padding-right:10px}
+  .res{grid-column:2;display:flex;align-items:center;gap:10px}
+  th,td{padding:8px 6px;font-size:.93rem}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <svg viewBox="-52 -52 104 104" aria-hidden="true"><defs><g id="b"><path d="M0 0C4 -18 16 -34 36 -34"/><path d="M-14 -8C-10 -30 6 -46 22 -45"/><path d="M-29 -16C-24 -34 -12 -46 2 -50"/></g></defs><circle r="50"/><use href="#b"/><use href="#b" transform="rotate(120)"/><use href="#b" transform="rotate(240)"/></svg>
+    <h1>SCO Volley</h1>
+    <p>Matchs et résultats, saison <span id="saison">2026/2027</span></p>
+  </div>
+</header>
+
+<div class="bar">
+  <nav class="wrap" aria-label="Choisir une équipe">
+    <div class="row" id="groupes" role="group" aria-label="Catégorie"></div>
+    <div class="row" id="equipes" role="group" aria-label="Équipe" hidden></div>
+  </nav>
+</div>
+
+<main class="wrap">
+  <p class="maj" id="maj" role="status">Chargement des matchs…</p>
+  <div class="cols" id="listes" hidden>
+    <section aria-labelledby="t1"><h2 id="t1">Prochains matchs</h2><ul id="next"></ul><button class="plus" type="button" id="plus-next">Voir plus de matchs</button></section>
+    <section aria-labelledby="t2"><h2 id="t2">Derniers résultats</h2><ul id="last"></ul><button class="plus" type="button" id="plus-last">Voir plus de résultats</button></section>
+  </div>
+  <section id="s-coupes" aria-labelledby="t3" hidden><h2 id="t3">Coupes</h2><div class="cols" id="coupes"></div></section>
+  <section id="s-class" aria-labelledby="t4" hidden><h2 id="t4">Classements</h2><div id="classements" style="display:grid;gap:8px"></div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>Résultats et calendriers publiés par la <a href="https://www.ffvb.org/" target="_blank" rel="noopener">FFvolley</a>.</p>
+  <p>Ce site ne dépose aucun cookie et ne mesure pas l'audience.</p>
+</div></footer>
+
+<script>
+{
+const PAS = 10;
+const JOURS = ['dim.','lun.','mar.','mer.','jeu.','ven.','sam.'];
+const MOIS = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+const $ = id => document.getElementById(id);
+const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const beau = t => t.toLowerCase().replace(/(^|[\s'-])(\S)/g, (m, a, b) => a + b.toUpperCase());
+const tour = t => (t || '').replace(/COUPE|CHALLENGE/g, x => x.toLowerCase());
+const quand = m => m.date + (m.heure || '99');
+let DATA, EQ = {}, TOUS = [], groupe = 'Toutes', equipe = '', nNext = PAS, nLast = PAS;
+
+function aujourdhui() {
+  const d = new Date();
+  return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+}
+const voulu = id => !!id && (equipe ? id === equipe : groupe === 'Toutes' || EQ[id]?.groupe === groupe);
+const garde = m => voulu(m.ed) || voulu(m.ee);
+const nom = (id, brut) => id && EQ[id] ? '<b>SCO ' + esc(EQ[id].court) + '</b>' : esc(brut);
+
+function ligne(m) {
+  const d = new Date(m.date + 'T12:00:00'), joue = m.sd !== null, heure = m.heure ? m.heure.replace(':', 'h') : 'À venir';
+  let res;
+  if (joue && m.ed && m.ee) res = '<span class="pill neutre">' + (+m.sd) + '-' + (+m.se) + '</span>Entre équipes du SCO';
+  else if (joue) {
+    const nous = +(m.ed ? m.sd : m.se), eux = +(m.ed ? m.se : m.sd), v = nous > eux;
+    res = '<span class="pill' + (v ? ' win' : '') + '">' + nous + '-' + eux + '</span>' + (v ? 'Victoire' : 'Défaite');
+  } else res = '<span class="pill neutre">' + esc(heure) + '</span>' +
+    (m.date < aujourdhui() ? 'Résultat en attente' : m.ed ? 'Domicile' : 'Extérieur');
+  const info = joue ? (m.sets === 'Forfait' ? 'Forfait' : m.sets ? 'Sets : ' + m.sets : '') : m.salle ? beau(m.salle) : '';
+  return '<li class="match"><div class="date"><span>' + JOURS[d.getDay()] + '</span><b>' + d.getDate() + '</b><span>' + MOIS[d.getMonth()] + '</span></div>' +
+    '<div><div class="comp">' + esc(m.comp) + '</div><div class="vs">' + nom(m.ed, m.dom) + ' <i>contre</i> ' + nom(m.ee, m.ext) + '</div>' +
+    (info ? '<div class="info">' + esc(info) + '</div>' : '') + '</div><div class="res">' + res + '</div></li>';
+}
+
+function boutons() {
+  const g = ['Toutes', ...new Set(DATA.equipes.map(e => e.groupe))];
+  $('groupes').innerHTML = g.map(x => '<button type="button" data-g="' + esc(x) + '" aria-pressed="' + (x === groupe) + '">' + esc(x) + '</button>').join('');
+  $('equipes').hidden = groupe === 'Toutes';
+  $('equipes').innerHTML = '<button type="button" data-e="" aria-pressed="' + !equipe + '">Toutes</button>' +
+    DATA.equipes.filter(e => e.groupe === groupe).map(e => '<button type="button" data-e="' + esc(e.id) + '" title="' + esc(e.nom) + '" aria-pressed="' + (e.id === equipe) + '">SCO ' + esc(e.court) + '</button>').join('');
+}
+
+function listes() {
+  const t = aujourdhui(), sel = TOUS.filter(garde);
+  const next = sel.filter(m => m.sd === null && m.date >= t).sort((a, b) => quand(a).localeCompare(quand(b)));
+  const last = sel.filter(m => m.sd !== null || m.date < t).sort((a, b) => quand(b).localeCompare(quand(a)));
+  $('next').innerHTML = next.slice(0, nNext).map(ligne).join('') || '<li class="empty">Aucun match à venir pour le moment.</li>';
+  $('last').innerHTML = last.slice(0, nLast).map(ligne).join('') || '<li class="empty">Pas encore de résultat.</li>';
+  $('plus-next').hidden = next.length <= nNext;
+  $('plus-last').hidden = last.length <= nLast;
+}
+
+function rendu() {
+  boutons(); listes();
+  const coupes = DATA.coupes.map(c => ({c, ms: c.matchs.filter(garde).sort((a, b) => quand(a).localeCompare(quand(b)))})).filter(x => x.ms.length);
+  $('s-coupes').hidden = !coupes.length;
+  $('coupes').innerHTML = coupes.map(({c, ms}) => '<div class="cup"><div><b>' + esc(c.nom) + '</b>' +
+    (c.url ? '<a href="' + esc(c.url) + '" target="_blank" rel="noopener">Tableau complet</a>' : '') + '</div><ul>' +
+    ms.map(m => ligne({...m, comp: tour(m.tour)})).join('') + '</ul></div>').join('');
+  const pl = DATA.poules.filter(p => p.classement.some(e => voulu(e.nous)));
+  $('s-class').hidden = !pl.length;
+  $('classements').innerHTML = pl.map(p => {
+    const nous = p.classement.filter(e => voulu(e.nous));
+    return '<details' + (equipe ? ' open' : '') + '><summary><b>' + esc(p.nom) + '</b><span>' +
+      nous.map(e => 'SCO ' + esc(EQ[e.nous].court) + ' : ' + (+e.rang) + (+e.rang === 1 ? 'er' : 'e') + ', ' + (+e.pts) + ' pts').join(' · ') +
+      '</span></summary><div class="scroll"><table><thead><tr><th>Rang</th><th>Équipe</th><th>Pts</th><th><abbr title="Joués">J</abbr></th><th><abbr title="Gagnés">G</abbr></th><th><abbr title="Perdus">P</abbr></th><th>Sets</th></tr></thead><tbody>' +
+      p.classement.map(e => '<tr' + (e.nous ? ' class="us"' : '') + '><td>' + (+e.rang) + '</td><td>' + nom(e.nous, e.equipe) + '</td><td>' +
+        [e.pts, e.j, e.g, e.p].map(Number).join('</td><td>') + '</td><td>' + (+e.sp) + '-' + (+e.sc) + '</td></tr>').join('') +
+      '</tbody></table></div><a class="lien" href="' + esc(p.url) + '" target="_blank" rel="noopener">Calendrier complet sur le site de la FFvolley</a></details>';
+  }).join('');
+}
+
+/* L'équipe choisie est dans l'adresse (#n2f) : chaque équipe a un lien à partager. */
+function depuisAdresse() {
+  const h = location.hash.slice(1);
+  equipe = EQ[h] ? h : '';
+  if (equipe) groupe = EQ[h].groupe;
+  nNext = nLast = PAS;
+  rendu();
+}
+function choisir(g, e) {
+  groupe = g; equipe = e; nNext = nLast = PAS;
+  try { history.replaceState(null, '', e ? '#' + e : location.pathname + location.search); } catch (_) {}
+  const y = $('groupes').scrollLeft, x = $('equipes').scrollLeft;
+  rendu();
+  $('groupes').scrollLeft = y; $('equipes').scrollLeft = x;
+  const haut = document.querySelector('main').offsetTop - document.querySelector('.bar').offsetHeight;
+  if (scrollY > haut) scrollTo(0, haut);
+}
+$('groupes').addEventListener('click', ev => { const b = ev.target.closest('button'); if (b) { choisir(b.dataset.g, ''); document.querySelector('#groupes [aria-pressed=true]').focus({preventScroll: true}); } });
+$('equipes').addEventListener('click', ev => { const b = ev.target.closest('button'); if (b) { choisir(groupe, b.dataset.e); document.querySelector('#equipes [aria-pressed=true]').focus({preventScroll: true}); } });
+$('plus-next').addEventListener('click', () => { nNext += PAS; listes(); });
+$('plus-last').addEventListener('click', () => { nLast += PAS; listes(); });
+addEventListener('hashchange', () => DATA && depuisAdresse());
+
+fetch('matchs.json?j=' + aujourdhui(), {cache: 'no-cache'}).then(r => { if (!r.ok) throw r.status; return r.json(); }).then(d => {
+  DATA = d;
+  d.equipes.forEach(e => EQ[e.id] = e);
+  d.poules.forEach(p => p.matchs.forEach(m => TOUS.push({...m, comp: p.nom})));
+  d.coupes.forEach(c => c.matchs.forEach(m => TOUS.push({...m, comp: c.nom + (m.tour ? ', ' + tour(m.tour) : '')})));
+  $('saison').textContent = d.saison;
+  $('maj').textContent = 'Dernière mise à jour le ' + new Date(d.maj).toLocaleDateString('fr-FR', {day: 'numeric', month: 'long', year: 'numeric'}) + '.';
+  $('listes').hidden = false;
+  depuisAdresse();
+}).catch(() => { $('maj').textContent = 'Les matchs n\'ont pas pu être chargés. Rechargez la page dans quelques instants.'; });
+}
+</script>
+</body>
+</html>
